@@ -1,0 +1,12 @@
+#shell=bash
+export PATH="${SHDIR}/usr/bin:${PATH}"
+export CMAKE_PREFIX_PATH="${SHDIR}/usr/CMAKE_PREFIX:${CMAKE_PREFIX_PATH:-}"
+export PKG_CONFIG_PATH="${SHDIR}/usr/lib/pkgconfig/:${SHDIR}/usr/lib64/pkgconfig/:${PKG_CONFIG_PATH:-}"
+export PKG_CONFIG_LIBFIR="${SHDIR}/usr/lib64/pkgconfig/:${SHDIR}/usr/lib/pkgconfig/:${PKG_CONFIG_LIBFIR:-}"
+export MANPATH="${SHDIR}/usr/share/man:${MANPATH:-}"
+export INFOPATH="${SHDIR}/usr/share/info:${INFOPATH:-}"
+export LD_LIBRARY_PATH="${SHDIR}/usr/lib/:${SHDIR}/usr/lib64/:${LD_LIBRARY_PATH:-}"
+export LIBRARY_PATH="${SHDIR}/usr/lib/:${SHDIR}/usr/lib64/:${LIBRARY_PATH:-}"
+export LD_RUN_PATH="${SHDIR}/usr/lib:${SHDIR}/usr/lib64/:${LD_RUN_PATH:-}"
+export CPLUS_INCLUDE_PATH="${SHDIR}/usr/include:${CPLUS_INCLUDE_PATH:-}"
+export C_INCLUDE_PATH="${SHDIR}/usr/include:${C_INCLUDE_PATH:-}"

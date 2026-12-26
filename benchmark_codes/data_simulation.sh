@@ -1,3 +1,23 @@
+# SUPERSEDED -- DO NOT RUN.
+#
+# This is an early draft of the simulation pipeline. It is incomplete (the
+# final "Isoform per gene" loop is an unclosed `for` with a [TODO] body, so the
+# file is not even valid bash) and it targets a yasim CLI that no longer exists:
+#   yasim alternative_splicing  ->  yasim generate_as_events --complexity N
+#   yasim transcribe            ->  python -m labw_utils.bioutils transcribe
+#   python -m bioutils          ->  python -m labw_utils.bioutils
+# The hardcoded LLRG paths (/root/miniconda3/envs/{pbsim,pbsim2,badread}/bin/)
+# are also dead; the current pipeline builds pbsim/pbsim2/pbsim3 from source
+# into ./bin/ via simulation/src/run.sh.
+#
+# The runnable replacement is:
+#   simulation/run.sh
+# which is a subset of the upstream article tree
+#   <yasim>/suppl_data_analysis/syq_article_simulation/run.sh
+# (yasim: https://github.com/WanluLiuLab/yasim).
+#
+# Kept only as a record of the pre-2023-07 draft.
+
 axel https://hgdownload.soe.ucsc.edu/goldenPath/ce11/bigZips/ce11.fa.gz
 gzip -dk ce11.fa.gz
 samtools faidx ce11.fa

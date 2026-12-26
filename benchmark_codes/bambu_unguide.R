@@ -11,5 +11,5 @@ args<-parser$parse_args()
 FA<-args$fasta
 BAM<-args$bam
 OUT<-args$output
-se<-bambu(reads=BAM,annotation = NULL,genome=FA,NDR=1,opt.discovery = list(min.txScore.singleExon = 0))
-writeBambuOutput(se,path=OUT)
+se<-bambu(reads=BAM,annotation = NULL,genome=FA,NDR=1,opt.discovery = list(min.txScore.singleExon = 0),quant=F)
+writeToGTF(se,OUT)
