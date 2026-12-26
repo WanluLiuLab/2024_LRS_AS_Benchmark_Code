@@ -16,10 +16,10 @@
         "MAX_SPLICE_MATCH_DIST":10,
         "min_fl_exon_len":40,
         "Max_site_per_splice":3,
-        "Min_sup_cnt":10,
+        "Min_sup_cnt":3,
         "Min_cnt_pct":0.01,
         "Min_sup_pct":0.2,
-        "strand_specific":1,
+        "strand_specific":0,
         "remove_incomp_reads":5
     },
     "alignment_parameters":{
