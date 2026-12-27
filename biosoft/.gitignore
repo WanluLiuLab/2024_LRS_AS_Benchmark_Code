@@ -53,3 +53,9 @@ ce11
 *.xz
 *.gvpkl
 *.summary
+*.raw
+*.old
+*.d/
+/NanoPlot-master/
+ESPRESSO-1.4.0/espresso
+/bambu_*.R
